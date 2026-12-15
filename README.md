@@ -207,7 +207,7 @@ Shows the model (XGBoost Classifier), dataset (German Credit), and task (binary 
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE). *(Add a `LICENSE` file to your repo.)*
+Released under the [MIT License](LICENSE).
 
 ---
 
