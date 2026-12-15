@@ -109,7 +109,7 @@ Then open the local URL shown in your terminal (usually `http://localhost:8501`)
 
 The app is a single-page, wide-layout **Streamlit** dashboard with a sidebar describing the project.
 
-![Credit Risk Assessment App](screenshots/app.png)
+![Credit Risk Assessment App](app.png)
 
 *The applicant form with default values. After clicking **Assess credit risk**, the prediction and probabilities appear below it.*
 
